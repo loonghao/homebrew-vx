@@ -4,8 +4,8 @@ class VxMsbuildBridge < Formula
   version "0.8.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/loonghao/vx/archive/refs/tags/v0.9.38.tar.gz"
-      sha256 "8692a929c255a3638615a28b1f402bdd3c6bfa92a5620acea079a2616fa31a01"
+      url "https://github.com/loonghao/vx/archive/refs/tags/v0.9.39.tar.gz"
+      sha256 "7fdd02b83f1f7255828db3230fe4345a0d1f494cf21642575a00a371db301823"
     end
     if Hardware::CPU.intel?
       url "https://github.com/loonghao/vx/releases/download/v0.8.9/vx-msbuild-bridge-x86_64-apple-darwin.tar.gz"
