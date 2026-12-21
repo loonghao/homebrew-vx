@@ -1,25 +1,25 @@
 class Vx < Formula
   desc "Universal Development Tool Manager"
   homepage "https://github.com/vx-org/vx"
-  version "0.9.40"
+  version "0.9.41"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vx-org/vx/releases/download/v0.9.40/vx-aarch64-apple-darwin.tar.gz"
-      sha256 "26edecc026cbf215c9f242fa8f7c8b851a33f762d1836d6abd348778c0c04069"
+      url "https://github.com/vx-org/vx/releases/download/v0.9.41/vx-aarch64-apple-darwin.tar.gz"
+      sha256 "46aeee8875c4e14c2be02862f738287f053ddd9210d92fa7abd5024a57056e9b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vx-org/vx/releases/download/v0.9.40/vx-x86_64-apple-darwin.tar.gz"
-      sha256 "9e1af5db5cc43e5f05697e093b51cd87f91646c7cd28d08d53161b7e1d012be1"
+      url "https://github.com/vx-org/vx/releases/download/v0.9.41/vx-x86_64-apple-darwin.tar.gz"
+      sha256 "e7fb7bd6b95ad1adb7ab09b0003638daed14adeab429aa7c57343b6e39c2044e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/vx-org/vx/releases/download/v0.9.40/vx-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bf0b785c0d81f4afbd0c9be7b139b4fdb587ad9ec109ca92b015ee4ee9c31e9a"
+      url "https://github.com/vx-org/vx/releases/download/v0.9.41/vx-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2251bf05df6b4c4320c76ab0433fd7681fc1bce27aae6bde4dfc7a2447282e6c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/vx-org/vx/releases/download/v0.9.40/vx-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "074af453392263076d7183913777c2117d07efe38065734c8c697a139c5c969f"
+      url "https://github.com/vx-org/vx/releases/download/v0.9.41/vx-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7ee84b0d4235fadcf810b1fd80f21e55aa587d47f7d453e25047c5535016b2fd"
     end
   end
   license "MIT"
