@@ -4,8 +4,8 @@ class Vx < Formula
   version "0.9.41"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/vx-org/vx/releases/download/v0.9.41/vx-aarch64-apple-darwin.tar.gz"
-      sha256 "46aeee8875c4e14c2be02862f738287f053ddd9210d92fa7abd5024a57056e9b"
+      url "https://github.com/vx-org/vx/archive/refs/tags/v0.9.42.tar.gz"
+      sha256 "3612ee7ff1228566642bb35c5e380f7b6d57fef70b957bbd6e1eb6306a7976b5"
     end
     if Hardware::CPU.intel?
       url "https://github.com/vx-org/vx/releases/download/v0.9.41/vx-x86_64-apple-darwin.tar.gz"
