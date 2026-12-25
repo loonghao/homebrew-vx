@@ -4,8 +4,8 @@ class VxStarMetadata < Formula
   version "0.8.10"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/loonghao/vx/archive/refs/tags/v0.9.38.tar.gz"
-      sha256 "8692a929c255a3638615a28b1f402bdd3c6bfa92a5620acea079a2616fa31a01"
+      url "https://github.com/loonghao/vx/archive/refs/tags/v0.9.40.tar.gz"
+      sha256 "a5b1f4101635faa3b48cf74d8944a0a350b510e4c4179a505cba1d9daa4ed039"
     end
     if Hardware::CPU.intel?
       url "https://github.com/loonghao/vx/releases/download/v0.8.10/vx-star-metadata-x86_64-apple-darwin.tar.gz"
