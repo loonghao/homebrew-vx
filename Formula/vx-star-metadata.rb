@@ -1,24 +1,24 @@
 class VxStarMetadata < Formula
   desc "Zero-dependency static metadata parser for provider.star files"
-  homepage "https://github.com/loonghao/vx"
+  homepage "https://github.com/vx-org/vx"
   version "0.8.10"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/loonghao/vx/archive/refs/tags/v0.9.38.tar.gz"
+      url "https://github.com/vx-org/vx/archive/refs/tags/v0.9.38.tar.gz"
       sha256 "8692a929c255a3638615a28b1f402bdd3c6bfa92a5620acea079a2616fa31a01"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/loonghao/vx/releases/download/v0.8.10/vx-star-metadata-x86_64-apple-darwin.tar.gz"
+      url "https://github.com/vx-org/vx/releases/download/v0.8.10/vx-star-metadata-x86_64-apple-darwin.tar.gz"
       sha256 "ae8a38aea9372e2b2689cbb813e8d20870c3cd1f398abb0df543173e9eeea8e6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/loonghao/vx/releases/download/v0.8.10/vx-star-metadata-aarch64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/vx-org/vx/releases/download/v0.8.10/vx-star-metadata-aarch64-unknown-linux-gnu.tar.gz"
       sha256 "4d7407df7231e917d1b6af0744a5d53d9cba3b095c2d8ed801ed66d52d76cd44"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/loonghao/vx/releases/download/v0.8.10/vx-star-metadata-x86_64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/vx-org/vx/releases/download/v0.8.10/vx-star-metadata-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "ae42a4a878138b51ff1e9d72d70d648d47881202244ef510091e8fb6a01ff960"
     end
   end
