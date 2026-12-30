@@ -1,24 +1,24 @@
 class VxMsbuildBridge < Formula
   desc "MSBuild.exe bridge that delegates to system VS MSBuild with Spectre auto-detection - used by vx MSVC provider"
-  homepage "https://github.com/loonghao/vx"
+  homepage "https://github.com/vx-org/vx"
   version "0.8.9"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/loonghao/vx/archive/refs/tags/v0.9.38.tar.gz"
+      url "https://github.com/vx-org/vx/archive/refs/tags/v0.9.38.tar.gz"
       sha256 "8692a929c255a3638615a28b1f402bdd3c6bfa92a5620acea079a2616fa31a01"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/loonghao/vx/releases/download/v0.8.9/vx-msbuild-bridge-x86_64-apple-darwin.tar.gz"
+      url "https://github.com/vx-org/vx/releases/download/v0.8.9/vx-msbuild-bridge-x86_64-apple-darwin.tar.gz"
       sha256 "2955ee925f9392daced919f1d322b2e7e8f7a674994c1a75afcb08d895855dcc"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/loonghao/vx/releases/download/v0.8.9/vx-msbuild-bridge-aarch64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/vx-org/vx/releases/download/v0.8.9/vx-msbuild-bridge-aarch64-unknown-linux-gnu.tar.gz"
       sha256 "056282810fa23767f17ae128e19f324f44b72e39a78bbf9449475fe6464cc8ff"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/loonghao/vx/releases/download/v0.8.9/vx-msbuild-bridge-x86_64-unknown-linux-gnu.tar.gz"
+      url "https://github.com/vx-org/vx/releases/download/v0.8.9/vx-msbuild-bridge-x86_64-unknown-linux-gnu.tar.gz"
       sha256 "cffe111de0f4503287998ffa0fc8e2dabd25b9a806ed645d35c64922d45f17a3"
     end
   end
